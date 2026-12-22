@@ -52,6 +52,7 @@ Ready-to-run per-user installers and portable zips for Windows x64 (AVX2 and bas
 | [**Command Palette and Overlays**](Command-Palette-and-Overlays) | Live Win32 runtime toggles, Quick Terminal, Search Overlay, and Terminal Inspector |
 | [**Shells, SSH, and CLI**](Shells-SSH-and-CLI) | Shell auto-detection, PowerShell and cmd integration, remote `xterm-ghostty` SSH setup, and `+action` CLI reference |
 | [**Windows Features and Runtime**](Windows-Features-and-Runtime) | Titlebar theming, DWM blur, Secure Input, notifications, clipboard and URL safety, OpenGL/Mesa3D fallback, ConPTY, and crash reports |
+| [**Terminal Protocols**](Terminal-Protocols) | Kitty graphics, keyboard, clipboard, notifications, pointer shapes, styled underlines, OSC extensions, and ConPTY caveats |
 | [**Building from Source**](Building-from-Source) | Zig/MSVC toolchain setup, debug builds, unit tests, `make-zip.ps1`, and Inno Setup installers |
 | [**Troubleshooting**](Troubleshooting) | Common fixes, stderr logging, crash minidumps, and known Windows/ConPTY limitations |
 
