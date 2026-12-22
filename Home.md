@@ -45,10 +45,15 @@ Ready-to-run per-user installers and portable zips for Windows x64 (AVX2 and bas
 | Guide | Covers |
 | --- | --- |
 | [**Quickstart**](Quickstart) | Installing Anitty, starter config, core shortcuts, and in-app updates |
+| [**Configuration**](Configuration) | Windows config lookup order, `key = value` syntax, `config-file` includes, CLI flags, and Windows options |
+| [**Keybindings**](Keybindings) | Default Windows shortcuts, custom `keybind` rules, chords, and system-wide `global:` hotkeys |
+| [**Themes and Fonts**](Themes-and-Fonts) | Bundled themes, auto light/dark switching, custom themes, Windows font discovery, and color emoji |
 | [**Tabs and Splits**](Tabs-and-Splits) | Horizontal and vertical tab sidebars, Tab Overview, split panes, session restore, and undo/redo |
 | [**Command Palette and Overlays**](Command-Palette-and-Overlays) | Live Win32 runtime toggles, Quick Terminal, Search Overlay, and Terminal Inspector |
 | [**Shells, SSH, and CLI**](Shells-SSH-and-CLI) | Shell auto-detection, PowerShell and cmd integration, remote `xterm-ghostty` SSH setup, and `+action` CLI reference |
 | [**Windows Features and Runtime**](Windows-Features-and-Runtime) | Titlebar theming, DWM blur, Secure Input, notifications, clipboard and URL safety, OpenGL/Mesa3D fallback, ConPTY, and crash reports |
+| [**Building from Source**](Building-from-Source) | Zig/MSVC toolchain setup, debug builds, unit tests, `make-zip.ps1`, and Inno Setup installers |
+| [**Troubleshooting**](Troubleshooting) | Common fixes, stderr logging, crash minidumps, and known Windows/ConPTY limitations |
 
 ---
 
