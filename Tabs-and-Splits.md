@@ -2,9 +2,11 @@
 
 ## Horizontal and Vertical Tabs
 
-![Anitty vertical tab sidebar and split panes](https://raw.githubusercontent.com/RecursiveFunctions/anitty/windows/images/windows/anitty-tabs-and-splits.png)
+Anitty uses a horizontal top tab bar by default and also supports an optional left or right vertical tab sidebar.
 
-Anitty supports both a traditional top tab bar and a left or right vertical tab sidebar.
+| Default Top Tab Bar | Optional Vertical Tab Sidebar (`windows-tabs-location = left`) |
+| --- | --- |
+| ![Anitty default top tab bar and split panes](https://raw.githubusercontent.com/RecursiveFunctions/anitty/windows/images/windows/anitty-tabs-and-splits.png) | ![Anitty optional vertical tab sidebar](https://raw.githubusercontent.com/RecursiveFunctions/anitty/windows/images/windows/anitty-vertical-tabs.png) |
 
 ```ini
 # top (default), left, or right
