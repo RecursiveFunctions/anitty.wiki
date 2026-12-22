@@ -83,6 +83,7 @@ flowchart LR
 | --- | --- |
 | [README.md](https://github.com/RecursiveFunctions/anitty/blob/windows/README.md) | Project overview, Quickstart, and build commands |
 | [dist/windows/README-windows.md](https://github.com/RecursiveFunctions/anitty/blob/windows/dist/windows/README-windows.md) | Packaging details, troubleshooting, known limitations, and code signing policy |
+| [CONTRIBUTING.md](https://github.com/RecursiveFunctions/anitty/blob/windows/CONTRIBUTING.md) | Contribution guidelines, PR checklist, and AI usage policy |
 | [CHANGELOG.md](https://github.com/RecursiveFunctions/anitty/blob/windows/CHANGELOG.md) | Release history (`vX.Y.Z` semantic versioning) |
 | [Ghostty Config Reference](https://ghostty.org/docs/config) | Full upstream configuration option reference |
 
